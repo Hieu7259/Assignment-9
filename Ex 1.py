@@ -1,4 +1,4 @@
-with open("C:/Users/Hieu/Downloads/mbox-short.txt", "r") as file:
+with open("file", "r") as file:
     linecount = 0
     for line in file:
         if line.strip():

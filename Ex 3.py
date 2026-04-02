@@ -1,6 +1,6 @@
 total_score = 0
 student = 0
-with open("C:/Users/Hieu/Downloads/testfile.txt", "r") as file:
+with open("file", "r") as file:
     for line in file:
         line = line.strip()
         if line:            
